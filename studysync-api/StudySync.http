@@ -1,0 +1,6 @@
+@StudySync_HostAddress = http://localhost:5115
+
+GET {{StudySync_HostAddress}}/
+Accept: application/json
+
+###
