@@ -486,3 +486,6 @@ $RECYCLE.BIN/
 #local settings - newver commit this
 appsettings.json
 appsettings.*.json
+
+#ef core migratrions
+Migrations/
